@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Portal</title>
+</head>
+
+<body>
+
+<h2 style="text-align:center">Register</h2>
+
+<center>
+<form id="registerForm">
+
+<input type="text" id="name" placeholder="Enter Name" required>
+<br><br>
+
+<input type="email" id="email" placeholder="Enter Email" required>
+<br><br>
+
+<input type="password" id="password" placeholder="Enter Password" required>
+<br><br>
+
+<button type="submit">Register</button>
+
+</form>
+</center>
+
+<hr>
+
+
+<h2 style="text-align:center">Login</h2>
+
+<center>
+<form id="loginForm">
+
+<input type="email" id="loginEmail" placeholder="Enter Email" required>
+<br><br>
+
+<input type="password" id="loginPassword" placeholder="Enter Password" required>
+<br><br>
+
+<button type="submit">Login</button>
+
+</form>
+</center>
+
+<hr>
+
+
+<h2 style="text-align:center">Delete User</h2>
+
+<center>
+<form onsubmit="deleteUser(); return false;">
+
+<input type="number" id="deleteId" placeholder="Enter ID to delete" required>
+<br><br>
+
+<button type="submit">Delete</button>
+
+</form>
+</center>
+
+
+<script src="./src/script.js"></script>
+
+</body>
+</html>
